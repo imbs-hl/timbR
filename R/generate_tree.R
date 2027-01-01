@@ -6,7 +6,7 @@
 #'
 #' @param rf                Random forest (rf), object of class \code{ranger} used with \code{write.forest = TRUE} to generate tree for.
 #' @param metric            Specification of the distance (dissimilarity) metric. Available are "splitting variables",
-#'                          "weighted splitting variables" and "prediction".
+#'                          "weighted splitting variables", "terminal nodes" and "prediction".
 #' @param train_data        Data set for training of artificial representative tree
 #' @param dependent_varname Name of the dependent variable used to create the \code{rf}
 #' @param importance.mode   If TRUE variable importance measures will be used to prioritize next split in tree generation.
