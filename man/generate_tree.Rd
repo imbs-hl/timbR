@@ -23,7 +23,7 @@ generate_tree(
 \item{rf}{Random forest (rf), object of class \code{ranger} used with \code{write.forest = TRUE} to generate tree for.}
 
 \item{metric}{Specification of the distance (dissimilarity) metric. Available are "splitting variables",
-"weighted splitting variables" and "prediction".}
+"weighted splitting variables", "terminal nodes" and "prediction".}
 
 \item{train_data}{Data set for training of artificial representative tree}
 
